@@ -1,6 +1,6 @@
 # Release Notes
 
-**Changes in PRIDE Converter v2.5.7 - (coming soon...):**
+**Changes in PRIDE Converter v2.5.7:**
   * LIBRARY UPDATE: Updated the omssa parser to version 1.6.3, fixing a problem with parsing omx files with intensity scale was a floating value.
   * LIBRARY UPDATE: Updated X!Tandem parser to version 1.7.7.
   * LIBRARY UPDATE: Updated ols-dialog to version 3.4.2.
